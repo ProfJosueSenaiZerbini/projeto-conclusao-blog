@@ -68,9 +68,6 @@ const LoginPage = () => {
         >
           <ArrowLeft size={16} /> Voltar para a Capa
         </Link>
-        <div className="relative">
-          <span className="absolute -top-1 -right-3 text-red-editorial text-xs sparkle">✦</span>
-        </div>
       </div>
 
       {/* Card Form */}
