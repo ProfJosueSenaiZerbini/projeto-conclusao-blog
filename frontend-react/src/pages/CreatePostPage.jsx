@@ -52,7 +52,7 @@ const CreatePostPage = () => {
   const [formData, setFormData] = useState({
     title: '',
     image: '',
-    category: 'Resenha',
+    category: '',
     content: '',
     rating: 3,
     hasSpoiler: false,
